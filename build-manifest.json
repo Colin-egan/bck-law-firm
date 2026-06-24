@@ -1,0 +1,57 @@
+{
+  "run_id": "run-20260624-192748",
+  "iteration": 1,
+  "built_at": "2026-06-24T19:45:00Z",
+  "framework": "static-html",
+  "routes": ["/"],
+  "components": [
+    "Header",
+    "HeroBanner",
+    "AboutSection",
+    "PracticeAreasSidebar",
+    "NewsArticles",
+    "AwardsBadges",
+    "ContactCTA",
+    "Footer"
+  ],
+  "asset_map": {
+    "logo": "https://bcklawfirm.com/wp-content/themes/BCKLaw/img/bck-logo.jpg",
+    "hero_banner": "https://bcklawfirm.com/wp-content/uploads/2026/03/team-banner-2026.jpg",
+    "badge_business_nc": "https://bcklawfirm.com/wp-content/uploads/2018/03/rating-business-nc.jpg",
+    "badge_secure_insight": "https://bcklawfirm.com/wp-content/uploads/2018/03/rating-secure-insight.jpg",
+    "badge_preeminent": "https://bcklawfirm.com/wp-content/uploads/2018/03/rating-preeminent.jpg",
+    "badge_mybadge": "https://bcklawfirm.com/wp-content/uploads/2024/04/mybadge.png",
+    "badge_client_champion_2023": "https://bcklawfirm.com/wp-content/uploads/2023/07/client-champion-2023.png"
+  },
+  "improvements": [
+    {
+      "category": "responsive",
+      "description": "Mobile-first layout with hamburger nav — two-column content stacks to single column on mobile (<900px), hamburger menu activates at 700px"
+    },
+    {
+      "category": "accessibility",
+      "description": "Semantic HTML5 elements (header, nav, main, aside, article, footer, address), proper ARIA labels, aria-current for active nav, skip-to-content link, WCAG AA contrast ratios on all text, accessible form with label/input associations and aria-required"
+    },
+    {
+      "category": "seo",
+      "description": "Full meta tags including description, Open Graph (og:title, og:description, og:image, og:url, og:type), canonical link, semantic heading hierarchy (h2 -> h3 -> h4), breadcrumb nav with aria-label"
+    },
+    {
+      "category": "performance",
+      "description": "Lazy-loaded images (loading=lazy) on non-critical assets, eager loading on hero and logo, no external JS dependencies (pure vanilla), Google Fonts loaded with preconnect hints"
+    },
+    {
+      "category": "design",
+      "description": "Preserved exact brand palette (#334e5b teal, #89aca1 sage, #f0da9b gold, #3c414d charcoal) with improved typography scale using Cormorant Garamond for display and Open Sans for body, smooth CSS transitions on hover states, flat/square border-radius on all interactive elements"
+    },
+    {
+      "category": "ux",
+      "description": "Smooth scroll for anchor links, hamburger Escape-key close, keyboard focus management, contact form validation with visual feedback, top bar with phone and email CTAs"
+    }
+  ],
+  "changes_applied": [
+    "Added h1 tag for heading hierarchy",
+    "Fixed footer contrast ratios to WCAG AA",
+    "Fixed ARIA listitem placement on award badges"
+  ]
+}
